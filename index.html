@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achievers IAS Academy - Premier UPSC & Civil Services Coaching</title>
+    <meta name="description" content="Achievers IAS Academy - India's leading coaching institute for UPSC Civil Services, CAPF AC, CDS, APPSC, TSPSC, and ACIO. Nurturing India's Tomorrow in Hanamkonda, Telangana.">
+    <meta name="keywords" content="IAS Coaching, UPSC, Civil Services, TSPSC Group 1, APPSC Group 1, CAPF AC, CDS, Hanamkonda, Telangana, Achievers IAS Academy">
+    <meta name="author" content="Achievers IAS Academy">
+    <link rel="icon" type="image/png" href="assets/ias_topper.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Premium Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-content">
+            <div class="logo-shield">
+                <svg viewBox="0 0 100 100" class="preloader-svg">
+                    <defs>
+                        <linearGradient id="gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#ffd700" />
+                            <stop offset="100%" stop-color="#b8860b" />
+                        </linearGradient>
+                        <linearGradient id="blue-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#1e3c72" />
+                            <stop offset="100%" stop-color="#2a5298" />
+                        </linearGradient>
+                    </defs>
+                    <!-- Outer Shield -->
+                    <path d="M50,5 L85,15 L85,45 C85,70 50,95 50,95 C50,95 15,70 15,45 L15,15 Z" fill="none" stroke="url(#gold-grad)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                    <!-- Inner Shield Contour -->
+                    <path d="M50,12 L78,20 L78,45 C78,65 50,86 50,86 C50,86 22,65 22,45 L22,20 Z" fill="url(#blue-grad)" opacity="0.3"/>
+                    <!-- Book Icon inside shield -->
+                    <path d="M35,45 Q50,40 50,50 Q50,40 65,45 L65,65 Q50,60 50,70 Q50,60 35,65 Z" fill="none" stroke="url(#gold-grad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    <!-- Center divider -->
+                    <line x1="50" y1="50" x2="50" y2="70" stroke="url(#gold-grad)" stroke-width="3"/>
+                    <!-- Stars -->
+                    <polygon points="50,22 53,28 60,29 55,34 56,41 50,37 44,41 45,34 40,29 47,28" fill="url(#gold-grad)" />
+                </svg>
+            </div>
+            <h2 class="preloader-title">Achievers IAS Academy</h2>
+            <p class="preloader-subtitle">Nurturing India's Tomorrow...</p>
+            <div class="preloader-bar-container">
+                <div class="preloader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="main-header">
+        <div class="container nav-container">
+            <a href="#" class="brand-logo" id="brand-logo">
+                <svg viewBox="0 0 100 100" class="logo-icon-small">
+                    <path d="M50,5 L85,15 L85,45 C85,70 50,95 50,95 C50,95 15,70 15,45 L15,15 Z" fill="none" stroke="var(--accent-gold)" stroke-width="5" stroke-linejoin="round"/>
+                    <path d="M35,45 Q50,40 50,50 Q50,40 65,45 L65,65 Q50,60 50,70 Q50,60 35,65 Z" fill="none" stroke="var(--accent-gold)" stroke-width="4" stroke-linejoin="round"/>
+                    <polygon points="50,22 53,28 60,29 55,34 56,41 50,37 44,41 45,34 40,29 47,28" fill="var(--accent-gold)" />
+                </svg>
+                <div class="logo-text">
+                    <span class="logo-main">Achievers</span>
+                    <span class="logo-sub">IAS Academy</span>
+                </div>
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#courses" class="nav-link">Courses</a></li>
+                    <li><a href="#faculty" class="nav-link">Faculty</a></li>
+                    <li><a href="#results" class="nav-link">Results</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Toggle light/dark theme">
+                    <svg class="sun-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="moon-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+
+                <!-- CTA Enroll Button -->
+                <a href="https://wa.me/916309755808?text=Hello%20Achievers%20IAS%20Academy%2C%20I%20would%20like%20to%20enroll%20in%20a%20coaching%20program." target="_blank" class="btn-enroll btn-primary btn-glow-gold">Enroll Now</a>
+
+                <!-- Hamburger Menu for Mobile -->
+                <button class="hamburger-menu" id="hamburger-menu" aria-label="Open navigation menu">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Canvas Background for Particles (Anti-Gravity Floating Particles) -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- 1. HERO SECTION -->
+    <section id="home" class="hero-section scroll-section">
+        <!-- Parallax Background Layers -->
+        <div class="parallax-layer layer-deep" data-speed="0.1"></div>
+        <div class="parallax-layer layer-mid" data-speed="0.25"></div>
+        <div class="parallax-layer layer-close" data-speed="0.45"></div>
+
+        <!-- Floating Abstract 3D Shapes -->
+        <div class="floating-shape shape-1 float-slow"></div>
+        <div class="floating-shape shape-2 float-medium"></div>
+        <div class="floating-shape shape-3 float-fast"></div>
+
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge reveal-fade-up">
+                    <svg viewBox="0 0 24 24" class="badge-icon-svg" fill="none" stroke="currentColor" stroke-width="2">
+                        <polygon points="12,2 22,8.5 22,15.5 12,22 2,15.5 2,8.5"></polygon>
+                        <polyline points="2,8.5 12,15 22,8.5"></polyline>
+                        <polyline points="12,22 12,15"></polyline>
+                    </svg>
+                    <span>Official UPSC Coaching Center</span>
+                </div>
+                
+                <h1 class="hero-title reveal-fade-up delay-1">
+                    <span class="floating-word">Achievers</span> 
+                    <span class="gradient-text text-gold">IAS Academy</span>
+                </h1>
+                
+                <h2 class="hero-tagline reveal-fade-up delay-2">Nurturing India’s Tomorrow</h2>
+                
+                <p class="hero-desc reveal-fade-up delay-3">
+                    Unlock your potential with India's premier academy for UPSC Civil Services. Combining expert mentorship, glassmorphic interactive study portals, and a legacy of top ranks to propel you into the civil services.
+                </p>
+
+                <div class="hero-actions reveal-fade-up delay-4">
+                    <a href="https://wa.me/916309755808?text=Hello%20Achievers%20IAS%20Academy%2C%20I%20would%20like%20to%20enroll%20in%20a%20coaching%20program." target="_blank" class="btn btn-primary btn-large btn-glow-gold magnetic-btn">Enroll Now</a>
+                    <a href="#courses" class="btn btn-secondary btn-large magnetic-btn">View Courses</a>
+                </div>
+
+                <div class="hero-mini-stats reveal-fade-up delay-5">
+                    <div class="mini-stat-item">
+                        <span class="mini-stat-num">450+</span>
+                        <span class="mini-stat-lbl">Selections</span>
+                    </div>
+                    <div class="mini-divider"></div>
+                    <div class="mini-stat-item">
+                        <span class="mini-stat-num">AIR 12</span>
+                        <span class="mini-stat-lbl">Highest Rank</span>
+                    </div>
+                    <div class="mini-divider"></div>
+                    <div class="mini-stat-item">
+                        <span class="mini-stat-num">100%</span>
+                        <span class="mini-stat-lbl">Dedication</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Premium Graphic / Depth Layer -->
+            <div class="hero-graphic-wrapper reveal-fade-right">
+                <div class="graphic-card tilt-card glass-card">
+                    <div class="card-bg-glow"></div>
+                    <img src="assets/academy_hero.png" alt="Achievers Academy Building" class="hero-building-img">
+                    <div class="graphic-badge badge-top-right float-medium">
+                        <div class="badge-icon">🏛️</div>
+                        <div class="badge-text">
+                            <strong>UPSC Center</strong>
+                            <span>Telangana State</span>
+                        </div>
+                    </div>
+                    <div class="graphic-badge badge-bottom-left float-slow">
+                        <div class="badge-icon">🎓</div>
+                        <div class="badge-text">
+                            <strong>A-Grade</strong>
+                            <span>Mentors</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. ABOUT SECTION -->
+    <section id="about" class="about-section scroll-section section-padding">
+        <div class="container">
+            <div class="section-header reveal-fade-up">
+                <span class="section-subtitle">Who We Are</span>
+                <h2 class="section-title">Nurturing Leaders for India's Future</h2>
+                <div class="section-title-line"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-info reveal-fade-left">
+                    <h3>Empowering Civil Servants since 2016</h3>
+                    <p class="lead-text">
+                        Achievers IAS Academy is dedicated to guiding civil services aspirants in achieving their dreams. Based in Hanamkonda, Telangana, we offer high-quality preparation pathways for UPSC Civil Services, state civil services (APPSC & TSPSC), defense exams, and intelligence assessments.
+                    </p>
+                    <p>
+                        Our pedagogical framework focuses on deep conceptual understanding, structured answer writing, analytical thinking, and continuous evaluation. By cultivating a space of high intellectual stimulation and personal guidance, we help students conquer the challenges of India's most rigorous examinations.
+                    </p>
+                    
+                    <div class="about-features">
+                        <div class="feature-badge">
+                            <span class="feature-icon">🛡️</span>
+                            <div class="feature-content">
+                                <h4>UPSC Success Focus</h4>
+                                <p>Specialized modules targeting prelims, mains, and detailed personality test guidelines.</p>
+                            </div>
+                        </div>
+                        <div class="feature-badge">
+                            <span class="feature-icon">📖</span>
+                            <div class="feature-content">
+                                <h4>Premium Study Material</h4>
+                                <p>Comprehensive notes, current affairs analysis, and weekly simulation mocks.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-cards-container reveal-fade-right">
+                    <!-- Mission Card -->
+                    <div class="glass-card mission-card tilt-card">
+                        <div class="card-glow-gold"></div>
+                        <div class="card-icon-header">
+                            <svg viewBox="0 0 24 24" class="card-svg-icon" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            </svg>
+                        </div>
+                        <h3>Our Mission</h3>
+                        <p>To provide accessible, comprehensive, and top-tier civil service guidance that transforms dedication into outstanding administrative success, fostering ethical leadership in India's bureaucracy.</p>
+                    </div>
+
+                    <!-- Vision Card -->
+                    <div class="glass-card vision-card tilt-card">
+                        <div class="card-glow-blue"></div>
+                        <div class="card-icon-header">
+                            <svg viewBox="0 0 24 24" class="card-svg-icon" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <circle cx="12" cy="12" r="6"></circle>
+                                <circle cx="12" cy="12" r="2"></circle>
+                            </svg>
+                        </div>
+                        <h3>Our Vision</h3>
+                        <p>To be the gold standard in Indian education, creating a community of dynamic, compassionate, and highly competent public servants who serve the nation with distinction.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. COURSES SECTION -->
+    <section id="courses" class="courses-section scroll-section section-padding">
+        <div class="container">
+            <div class="section-header reveal-fade-up">
+                <span class="section-subtitle">Academic Programs</span>
+                <h2 class="section-title">Our Specialized Courses</h2>
+                <div class="section-title-line"></div>
+                <p class="section-desc">Designed by elite subject experts, our curriculum ensures thorough coverage of syllabus topics, continuous practice, and high-impact guidance.</p>
+            </div>
+
+            <div class="courses-grid">
+                <!-- Course 1: UPSC -->
+                <div class="glass-card course-card tilt-card reveal-fade-up" data-delay="1">
+                    <div class="floating-badge-mini">Premium</div>
+                    <div class="course-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                        </svg>
+                    </div>
+                    <h3>UPSC Civil Services</h3>
+                    <p class="course-subtitle">IAS / IPS / IRS / IFS</p>
+                    <p class="course-desc">A comprehensive 3-stage program for Prelims, Mains, and the Interview. Special focus on optional subjects and daily writing practice.</p>
+                    <ul class="course-bullets">
+                        <li><span>✔</span> Interactive Mentorship</li>
+                        <li><span>✔</span> Weekly Mock Tests</li>
+                        <li><span>✔</span> Current Affairs Digest</li>
+                    </ul>
+                    <a href="https://wa.me/916309755808?text=Hello%20Achievers%20IAS%20Academy%2C%20I%20would%20like%20to%20enroll%20in%20the%20UPSC%20Civil%20Services%20program." target="_blank" class="btn btn-card btn-glow-gold">Enroll Program</a>
+                </div>
+
+                <!-- Course 2: CAPF AC -->
+                <div class="glass-card course-card tilt-card reveal-fade-up" data-delay="2">
+                    <div class="floating-badge-mini">Defense</div>
+                    <div class="course-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                            <path d="M12 17v-6"></path>
+                        </svg>
+                    </div>
+                    <h3>CAPF AC</h3>
+                    <p class="course-subtitle">Assistant Commandant</p>
+                    <p class="course-desc">Focused preparation for Central Armed Police Forces Assistant Commandant exam. Covers Paper I (General Ability) and Paper II (Writing Skills).</p>
+                    <ul class="course-bullets">
+                        <li><span>✔</span> Paper II Essay Practice</li>
+                        <li><span>✔</span> Physical Test Guidance</li>
+                        <li><span>✔</span> Dedicated GK Classes</li>
+                    </ul>
+                    <a href="https://wa.me/916309755808?text=Hello%20Achievers%20IAS%20Academy%2C%20I%20would%20like%20to%20enroll%20in%20the%20CAPF%20AC%20program." target="_blank" class="btn btn-card btn-glow-blue">Enroll Program</a>
+                </div>
+
+                <!-- Course 3: CDS -->
+                <div class="glass-card course-card tilt-card reveal-fade-up" data-delay="3">
+                    <div class="floating-badge-mini">Defense</div>
+                    <div class="course-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="6 2 18 2 18 6 6 6"></polygon>
+                            <rect x="3" y="6" width="18" height="16" rx="2"></rect>
+                            <line x1="10" y1="12" x2="14" y2="12"></line>
+                        </svg>
+                    </div>
+                    <h3>CDS</h3>
+                    <p class="course-subtitle">Combined Defence Services</p>
+                    <p class="course-desc">Rigorous pathway for IMA, OTA, AFA, and NA entry. Detailed strategies for Mathematics, English, and General Knowledge modules.</p>
+                    <ul class="course-bullets">
+                        <li><span>✔</span> SSB Interview Prep</li>
+                        <li><span>✔</span> English Grammar Mastery</li>
+                        <li><span>✔</span> Concept Speed Math</li>
+                    </ul>
+                    <a href="https://wa.me/916309755808?text=Hello%20Achievers%20IAS%20Academy%2C%20I%20would%20like%20to%20enroll%20in%20the%20CDS%20program." target="_blank" class="btn btn-card btn-glow-gold">Enroll Program</a>
+                </div>
+
+                <!-- Course 4: State PSC -->
+                <div class="glass-card course-card tilt-card reveal-fade-up" data-delay="4">
+                    <div class="floating-badge-mini">State Civil</div>
+                    <div class="course-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                            <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                        </svg>
+                    </div>
+                    <h3>APPSC / TSPSC Group-I</h3>
+                    <p class="course-subtitle">Telangana & Andhra Pradesh</p>
+                    <p class="course-desc">Expert syllabus targeting state dynamics, regional history, geography, policies, and writing requirements for Group-I selections.</p>
+                    <ul class="course-bullets">
+                        <li><span>✔</span> Regional Syllabus Focus</li>
+                        <li><span>✔</span> Telugu/English Medium</li>
+                        <li><span>✔</span> State Budget Analysis</li>
+                    </ul>
+                    <a href="https://wa.me/916309755808?text=Hello%20Achievers%20IAS%20Academy%2C%20I%20would%20like%20to%20enroll%20in%20the%20APPSC%20%2F%20TSPSC%20Group-I%20program." target="_blank" class="btn btn-card btn-glow-blue">Enroll Program</a>
+                </div>
+
+                <!-- Course 5: ACIO (IB) -->
+                <div class="glass-card course-card tilt-card reveal-fade-up" data-delay="5">
+                    <div class="floating-badge-mini">Intelligence</div>
+                    <div class="course-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            <path d="M12 8v4"></path>
+                            <path d="M12 16h.01"></path>
+                        </svg>
+                    </div>
+                    <h3>ACIO (IB)</h3>
+                    <p class="course-subtitle">Assistant Central Intelligence Officer</p>
+                    <p class="course-desc">Elite analytical coaching for the Intelligence Bureau examinations. Comprehensive prep covering Tier 1 (Aptitude/GK) & Tier 2 (Descriptive).</p>
+                    <ul class="course-bullets">
+                        <li><span>✔</span> Reasoning & Aptitude Drills</li>
+                        <li><span>✔</span> Descriptive Writing Guides</li>
+                        <li><span>✔</span> Interview Case Studies</li>
+                    </ul>
+                    <a href="https://wa.me/916309755808?text=Hello%20Achievers%20IAS%20Academy%2C%20I%20would%20like%20to%20enroll%20in%20the%20ACIO%20%28IB%29%20program." target="_blank" class="btn btn-card btn-glow-gold">Enroll Program</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. FACULTY SECTION -->
+    <section id="faculty" class="faculty-section scroll-section section-padding">
+        <div class="container">
+            <div class="section-header reveal-fade-up">
+                <span class="section-subtitle">Our Mentors</span>
+                <h2 class="section-title">Meet Our Distinguished Faculty</h2>
+                <div class="section-title-line"></div>
+                <p class="section-desc">Learn from distinguished academicians, authors, and industry experts with decades of UPSC mentoring experience.</p>
+            </div>
+
+            <div class="faculty-grid">
+                <!-- Faculty 1 -->
+                <div class="glass-card faculty-card tilt-card reveal-fade-up" data-delay="1">
+                    <div class="faculty-avatar-container">
+                        <svg viewBox="0 0 100 100" class="faculty-avatar-svg">
+                            <defs>
+                                <linearGradient id="f1-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#1a365d" />
+                                    <stop offset="100%" stop-color="#744210" />
+                                </linearGradient>
+                            </defs>
+                            <circle cx="50" cy="50" r="48" fill="url(#f1-grad)" stroke="var(--accent-gold)" stroke-width="2"/>
+                            <!-- Abstract Stylized Professor Icon -->
+                            <circle cx="50" cy="35" r="18" fill="#e2e8f0"/>
+                            <path d="M22,78 C22,60 32,58 50,58 C68,58 78,60 78,78 C78,82 72,86 50,86 C28,86 22,82 22,78 Z" fill="#cbd5e0"/>
+                            <!-- Glasses -->
+                            <rect x="40" y="32" width="8" height="4" rx="1" stroke="#1a202c" stroke-width="1.5" fill="none"/>
+                            <rect x="52" y="32" width="8" height="4" rx="1" stroke="#1a202c" stroke-width="1.5" fill="none"/>
+                            <line x1="48" y1="34" x2="52" y2="34" stroke="#1a202c" stroke-width="1.5"/>
+                        </svg>
+                        <div class="faculty-glow"></div>
+                    </div>
+                    <h3>Dr. Sathyadeva Rao</h3>
+                    <p class="faculty-role">Senior Faculty, Polity & Governance</p>
+                    <p class="faculty-bio">PhD in Public Administration, Author of 'Indian Polity Essentials', 15+ years training top rankers.</p>
+                    <div class="faculty-socials">
+                        <a href="#" aria-label="LinkedIn">LN</a>
+                        <a href="#" aria-label="Twitter">TW</a>
+                        <a href="#" aria-label="Email">✉</a>
+                    </div>
+                </div>
+
+                <!-- Faculty 2 -->
+                <div class="glass-card faculty-card tilt-card reveal-fade-up" data-delay="2">
+                    <div class="faculty-avatar-container">
+                        <svg viewBox="0 0 100 100" class="faculty-avatar-svg">
+                            <defs>
+                                <linearGradient id="f2-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#2a4365" />
+                                    <stop offset="100%" stop-color="#2b6cb0" />
+                                </linearGradient>
+                            </defs>
+                            <circle cx="50" cy="50" r="48" fill="url(#f2-grad)" stroke="var(--accent-gold)" stroke-width="2"/>
+                            <circle cx="50" cy="35" r="18" fill="#edf2f7"/>
+                            <path d="M22,78 C22,60 32,58 50,58 C68,58 78,60 78,78 C78,82 72,86 50,86 C28,86 22,82 22,78 Z" fill="#cbd5e0"/>
+                        </svg>
+                        <div class="faculty-glow"></div>
+                    </div>
+                    <h3>Mr. Rajesh Sharma</h3>
+                    <p class="faculty-role">Head of History & International Relations</p>
+                    <p class="faculty-bio">Former Civil Servant, expert in Modern History and Strategic Geopolitics, regular columnist in National Dailies.</p>
+                    <div class="faculty-socials">
+                        <a href="#" aria-label="LinkedIn">LN</a>
+                        <a href="#" aria-label="Twitter">TW</a>
+                        <a href="#" aria-label="Email">✉</a>
+                    </div>
+                </div>
+
+                <!-- Faculty 3 -->
+                <div class="glass-card faculty-card tilt-card reveal-fade-up" data-delay="3">
+                    <div class="faculty-avatar-container">
+                        <svg viewBox="0 0 100 100" class="faculty-avatar-svg">
+                            <defs>
+                                <linearGradient id="f3-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#2d3748" />
+                                    <stop offset="100%" stop-color="#b8860b" />
+                                </linearGradient>
+                            </defs>
+                            <circle cx="50" cy="50" r="48" fill="url(#f3-grad)" stroke="var(--accent-gold)" stroke-width="2"/>
+                            <circle cx="50" cy="35" r="18" fill="#edf2f7"/>
+                            <path d="M22,78 C22,60 32,58 50,58 C68,58 78,60 78,78 C78,82 72,86 50,86 C28,86 22,82 22,78 Z" fill="#e2e8f0"/>
+                            <!-- Glasses -->
+                            <rect x="40" y="32" width="8" height="4" rx="1" stroke="#1a202c" stroke-width="1.5" fill="none"/>
+                            <rect x="52" y="32" width="8" height="4" rx="1" stroke="#1a202c" stroke-width="1.5" fill="none"/>
+                            <line x1="48" y1="34" x2="52" y2="34" stroke="#1a202c" stroke-width="1.5"/>
+                        </svg>
+                        <div class="faculty-glow"></div>
+                    </div>
+                    <h3>Ms. Anjali Patel</h3>
+                    <p class="faculty-role">Expert Faculty, Geography & Ecology</p>
+                    <p class="faculty-bio">M.Sc Environmental Sciences, specialized in Disaster Management and Indian Agricultural Geography, 8+ years experience.</p>
+                    <div class="faculty-socials">
+                        <a href="#" aria-label="LinkedIn">LN</a>
+                        <a href="#" aria-label="Twitter">TW</a>
+                        <a href="#" aria-label="Email">✉</a>
+                    </div>
+                </div>
+
+                <!-- Faculty 4 -->
+                <div class="glass-card faculty-card tilt-card reveal-fade-up" data-delay="4">
+                    <div class="faculty-avatar-container">
+                        <svg viewBox="0 0 100 100" class="faculty-avatar-svg">
+                            <defs>
+                                <linearGradient id="f4-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#1a202c" />
+                                    <stop offset="100%" stop-color="#2d3748" />
+                                </linearGradient>
+                            </defs>
+                            <circle cx="50" cy="50" r="48" fill="url(#f4-grad)" stroke="var(--accent-gold)" stroke-width="2"/>
+                            <circle cx="50" cy="35" r="18" fill="#edf2f7"/>
+                            <path d="M22,78 C22,60 32,58 50,58 C68,58 78,60 78,78 C78,82 72,86 50,86 C28,86 22,82 22,78 Z" fill="#cbd5e0"/>
+                        </svg>
+                        <div class="faculty-glow"></div>
+                    </div>
+                    <h3>Mr. Vikram Kumar</h3>
+                    <p class="faculty-role">Lead Faculty, Economics & CSAT</p>
+                    <p class="faculty-bio">B.Tech IIT Kharagpur, Economy analyst, designed unique shortcuts for CSAT math modules that double student speed.</p>
+                    <div class="faculty-socials">
+                        <a href="#" aria-label="LinkedIn">LN</a>
+                        <a href="#" aria-label="Twitter">TW</a>
+                        <a href="#" aria-label="Email">✉</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. RESULTS / SUCCESS STORIES -->
+    <section id="results" class="results-section scroll-section section-padding">
+        <!-- Floating Elements for Depth -->
+        <div class="floating-shape shape-4 float-slow"></div>
+        <div class="floating-shape shape-5 float-medium"></div>
+
+        <div class="container">
+            <div class="section-header reveal-fade-up">
+                <span class="section-subtitle">Legacy of Excellence</span>
+                <h2 class="section-title">Our Hall of Fame & Testimonials</h2>
+                <div class="section-title-line"></div>
+            </div>
+
+            <!-- Stats Counter Block -->
+            <div class="stats-grid">
+                <div class="glass-card stat-card tilt-card reveal-fade-up" data-delay="1">
+                    <span class="stat-icon">🎓</span>
+                    <h3 class="stat-number" data-target="450">0</h3>
+                    <p class="stat-label">UPSC Selections</p>
+                </div>
+                <div class="glass-card stat-card tilt-card reveal-fade-up" data-delay="2">
+                    <span class="stat-icon">⭐</span>
+                    <div class="stat-num-container">
+                        <span class="stat-prefix">AIR</span>
+                        <h3 class="stat-number" data-target="12">0</h3>
+                    </div>
+                    <p class="stat-label">Top Highest Rank</p>
+                </div>
+                <div class="glass-card stat-card tilt-card reveal-fade-up" data-delay="3">
+                    <span class="stat-icon">🏛️</span>
+                    <h3 class="stat-number" data-target="180">0</h3>
+                    <p class="stat-label">Defense Selections</p>
+                </div>
+                <div class="glass-card stat-card tilt-card reveal-fade-up" data-delay="4">
+                    <span class="stat-icon">💎</span>
+                    <h3 class="stat-number" data-target="10">0</h3>
+                    <p class="stat-label">Years of Excellence</p>
+                </div>
+            </div>
+
+            <!-- Testimonials Testimonial Carousel/Slider -->
+            <div class="testimonial-slider-container reveal-fade-up">
+                <div class="testimonial-slider" id="testimonial-slider">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide active">
+                        <div class="testimonial-card glass-card">
+                            <div class="testimonial-quote">“</div>
+                            <p class="testimonial-text">
+                                The answer writing program at Achievers IAS Academy was a game changer for my UPSC preparation. Dr. Sathyadeva Rao's Polity inputs and the constant current affairs analytics gave me an edge in the GS-II paper. The individual guidance helped me align my thoughts and write structured answers within the timeline.
+                            </p>
+                            <div class="testimonial-user">
+                                <img src="assets/ias_topper.png" alt="Ananya Reddy" class="testimonial-img">
+                                <div class="testimonial-meta">
+                                    <h4>Ananya Reddy, IAS</h4>
+                                    <p class="testimonial-rank">AIR 12, UPSC CSE 2025</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card glass-card">
+                            <div class="testimonial-quote">“</div>
+                            <p class="testimonial-text">
+                                Prepared for CAPF AC and CDS under Vikram Sir's mentorship. The conceptual clarity and mock simulations gave me massive confidence. The physical test support and SSB interview guidelines are unmatched. I strongly recommend Achievers to any defense aspirant.
+                            </p>
+                            <div class="testimonial-user">
+                                <svg viewBox="0 0 100 100" class="testimonial-img-placeholder">
+                                    <circle cx="50" cy="50" r="48" fill="#1a365d" stroke="#ffd700" stroke-width="2"/>
+                                    <circle cx="50" cy="35" r="16" fill="#e2e8f0"/>
+                                    <path d="M25,75 C25,62 35,60 50,60 C65,60 75,62 75,75" fill="#cbd5e0"/>
+                                </svg>
+                                <div class="testimonial-meta">
+                                    <h4>Karthik Kumar, AC</h4>
+                                    <p class="testimonial-rank">Selected CAPF AC 2024</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card glass-card">
+                            <div class="testimonial-quote">“</div>
+                            <p class="testimonial-text">
+                                APPSC Group-I classes were tailored precisely to state syllabus demands. Rajesh Sir's historical context made regional history super interesting. The mock interview sessions boosted my confidence significantly. Truly a center of absolute excellence.
+                            </p>
+                            <div class="testimonial-user">
+                                <svg viewBox="0 0 100 100" class="testimonial-img-placeholder">
+                                    <circle cx="50" cy="50" r="48" fill="#744210" stroke="#ffd700" stroke-width="2"/>
+                                    <circle cx="50" cy="35" r="16" fill="#edf2f7"/>
+                                    <path d="M25,75 C25,62 35,60 50,60 C65,60 75,62 75,75" fill="#cbd5e0"/>
+                                </svg>
+                                <div class="testimonial-meta">
+                                    <h4>Priyanka Reddy, Dy. Collector</h4>
+                                    <p class="testimonial-rank">TSPSC Group 1 Selection</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slider Controls -->
+                <div class="slider-controls">
+                    <button class="slider-btn prev-btn" id="prev-testimonial" aria-label="Previous Testimonial">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+                    </button>
+                    <div class="slider-indicators" id="slider-indicators">
+                        <span class="indicator active" data-slide="0"></span>
+                        <span class="indicator" data-slide="1"></span>
+                        <span class="indicator" data-slide="2"></span>
+                    </div>
+                    <button class="slider-btn next-btn" id="next-testimonial" aria-label="Next Testimonial">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. CONTACT SECTION -->
+    <section id="contact" class="contact-section scroll-section section-padding">
+        <div class="container">
+            <div class="section-header reveal-fade-up">
+                <span class="section-subtitle">Get In Touch</span>
+                <h2 class="section-title">Begin Your Journey Today</h2>
+                <div class="section-title-line"></div>
+                <p class="section-desc">Reach out to our counselors or visit our Hanamkonda branch to get a customized roadmap for your exam preparation.</p>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Contact Details -->
+                <div class="contact-info reveal-fade-left">
+                    <div class="glass-card contact-card tilt-card">
+                        <h3>Contact Information</h3>
+                        <div class="info-item">
+                            <span class="info-icon">📍</span>
+                            <div class="info-text">
+                                <strong>Address</strong>
+                                <p>Kandakatla Gateway, Hanamkonda, Telangana, 506001</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <span class="info-icon">📞</span>
+                            <div class="info-text">
+                                <strong>Phone Numbers</strong>
+                                <p><a href="tel:+916309755808">+91 6309755808</a>, <a href="tel:+917893365808">+91 7893365808</a></p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <span class="info-icon">✉</span>
+                            <div class="info-text">
+                                <strong>Email Address</strong>
+                                <p><a href="mailto:achieversias.wgl@gmail.com">achieversias.wgl@gmail.com</a></p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <span class="info-icon">⏰</span>
+                            <div class="info-text">
+                                <strong>Office Hours</strong>
+                                <p>Monday – Sunday: 8:00 AM – 8:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Modern styled Google Map Embed Box -->
+                    <div class="map-embed-container glass-card reveal-fade-up">
+                        <div class="map-overlay">
+                            <h4>Find Us on Google Maps</h4>
+                            <p>Kandakatla Gateway, Hanamkonda</p>
+                        </div>
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3794.75704907106!2d79.56947231481977!3d18.013444987708573!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a334fb3f46a2a07%3A0xe54d6fa7c64882df!2sKandakatla%20Gateway!5e0!3m2!1sen!2sin!4v1680000000000!5m2!1sen!2sin" 
+                            width="100%" 
+                            height="240" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            class="google-map-iframe"
+                            aria-label="Google Map location of Kandakatla Gateway Hanamkonda"
+                        ></iframe>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-container reveal-fade-right">
+                    <form class="glass-card contact-form" id="contact-form">
+                        <h3>Send Us a Message</h3>
+                        <p>Fill out the form below and one of our academic advisors will contact you shortly.</p>
+                        
+                        <div class="form-group">
+                            <label for="form-name">Full Name</label>
+                            <input type="text" id="form-name" required placeholder="Enter your full name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="form-email">Email Address</label>
+                            <input type="email" id="form-email" required placeholder="name@domain.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="form-phone">Phone Number</label>
+                            <input type="tel" id="form-phone" required pattern="[0-9]{10}" placeholder="10-digit mobile number">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="form-course">Interested Course</label>
+                            <select id="form-course" required>
+                                <option value="" disabled selected>Select a program</option>
+                                <option value="upsc">UPSC Civil Services</option>
+                                <option value="capf">CAPF AC</option>
+                                <option value="cds">CDS</option>
+                                <option value="psc">APPSC / TSPSC Group-I</option>
+                                <option value="acio">ACIO (IB)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="form-message">Your Message</label>
+                            <textarea id="form-message" rows="4" required placeholder="Tell us about your learning goals..."></textarea>
+                        </div>
+
+                        <!-- Button with magnet effect and ripple -->
+                        <button type="submit" class="btn btn-primary btn-full btn-glow-gold magnetic-btn">
+                            Submit Inquiry
+                        </button>
+                        <div id="form-success-msg" class="form-success-msg">
+                            ✓ Message sent successfully! Our coordinator will contact you soon.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="brand-logo">
+                    <svg viewBox="0 0 100 100" class="logo-icon-small">
+                        <path d="M50,5 L85,15 L85,45 C85,70 50,95 50,95 C50,95 15,70 15,45 L15,15 Z" fill="none" stroke="var(--accent-gold)" stroke-width="5" stroke-linejoin="round"/>
+                        <path d="M35,45 Q50,40 50,50 Q50,40 65,45 L65,65 Q50,60 50,70 Q50,60 35,65 Z" fill="none" stroke="var(--accent-gold)" stroke-width="4" stroke-linejoin="round"/>
+                        <polygon points="50,22 53,28 60,29 55,34 56,41 50,37 44,41 45,34 40,29 47,28" fill="var(--accent-gold)" />
+                    </svg>
+                    <div class="logo-text">
+                        <span class="logo-main">Achievers</span>
+                        <span class="logo-sub">IAS Academy</span>
+                    </div>
+                </a>
+                <p class="footer-desc">
+                    Achievers IAS Academy is India's leading civil service and administrative preparation coaching center, offering optimized training strategies for aspiring leaders.
+                </p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">FB</a>
+                    <a href="#" aria-label="Twitter">TW</a>
+                    <a href="#" aria-label="Instagram">IG</a>
+                    <a href="https://youtube.com" target="_blank" aria-label="YouTube">YT</a>
+                    <a href="#" aria-label="LinkedIn">LN</a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Academy</a></li>
+                    <li><a href="#courses">Academic Courses</a></li>
+                    <li><a href="#faculty">Our Mentors</a></li>
+                    <li><a href="#results">Results & Toppers</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h3>Our Programs</h3>
+                <ul>
+                    <li><a href="#courses">UPSC Civil Services</a></li>
+                    <li><a href="#courses">CAPF Assistant Commandant</a></li>
+                    <li><a href="#courses">Combined Defence Services</a></li>
+                    <li><a href="#courses">APPSC / TSPSC Group 1</a></li>
+                    <li><a href="#courses">ACIO (Intelligence Bureau)</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-whatsapp">
+                <h3>WhatsApp Chat</h3>
+                <p>Have questions about courses, admissions, or class timings? Connect with our expert advisors directly on WhatsApp for instant guidance.</p>
+                <a href="https://wa.me/916309755808?text=Hello%20Achievers%20IAS%20Academy%2C%20I%20have%20an%20inquiry%20regarding%20the%20coaching%20programs." target="_blank" class="btn footer-wa-btn">
+                    <svg viewBox="0 0 24 24" class="wa-icon-svg" fill="currentColor">
+                        <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.717-1.458L0 24zm6.59-4.846c1.6.95 3.16 1.448 4.705 1.449 5.423-.001 9.83-4.417 9.833-9.845.002-2.63-1.02-5.101-2.88-6.964-1.858-1.863-4.329-2.887-6.961-2.888-5.427 0-9.833 4.418-9.836 9.847-.001 1.702.46 3.361 1.332 4.815l-.991 3.616 3.798-.995zM17.96 14.65c-.326-.163-1.93-.953-2.229-1.062-.299-.109-.517-.163-.734.163-.217.327-.843 1.062-1.034 1.28-.19.217-.38.244-.706.081-3.617-1.81-4.887-3.13-5.642-4.428-.195-.336-.02-.516.15-.686.152-.153.326-.38.489-.571.163-.19.217-.327.326-.545.109-.217.055-.407-.027-.571-.082-.163-.734-1.77-.999-2.427-.267-.643-.55-.544-.734-.544-.19 0-.407-.027-.624-.027-.217 0-.571.081-.87.408-.299.327-1.14 1.116-1.14 2.723 0 1.605 1.169 3.159 1.332 3.377.163.217 2.3 3.512 5.571 4.928 2.71 1.173 3.261.94 3.86.883.597-.058 1.93-.79 2.202-1.552.272-.763.272-1.415.19-1.552-.082-.136-.299-.217-.625-.38z"/>
+                    </svg>
+                    <span>Message WhatsApp</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p>&copy; 2026 Achievers IAS Academy, Hanamkonda. All rights reserved.</p>
+                <p>Designed with Anti-Gravity UI for modern aspirants.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Action Button -->
+    <a href="https://wa.me/916309755808?text=Hello%20Achievers%20IAS%20Academy%2C%20I%20have%20an%20inquiry%20regarding%20the%20coaching%20programs." 
+       target="_blank" 
+       class="floating-whatsapp-btn" 
+       aria-label="Chat on WhatsApp"
+       id="floating-whatsapp-btn">
+        <span class="whatsapp-tooltip">Chat with us</span>
+        <svg viewBox="0 0 24 24" class="floating-wa-icon" fill="currentColor">
+            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.717-1.458L0 24zm6.59-4.846c1.6.95 3.16 1.448 4.705 1.449 5.423-.001 9.83-4.417 9.833-9.845.002-2.63-1.02-5.101-2.88-6.964-1.858-1.863-4.329-2.887-6.961-2.888-5.427 0-9.833 4.418-9.836 9.847-.001 1.702.46 3.361 1.332 4.815l-.991 3.616 3.798-.995zM17.96 14.65c-.326-.163-1.93-.953-2.229-1.062-.299-.109-.517-.163-.734.163-.217.327-.843 1.062-1.034 1.28-.19.217-.38.244-.706.081-3.617-1.81-4.887-3.13-5.642-4.428-.195-.336-.02-.516.15-.686.152-.153.326-.38.489-.571.163-.19.217-.327.326-.545.109-.217.055-.407-.027-.571-.082-.163-.734-1.77-.999-2.427-.267-.643-.55-.544-.734-.544-.19 0-.407-.027-.624-.027-.217 0-.571.081-.87.408-.299.327-1.14 1.116-1.14 2.723 0 1.605 1.169 3.159 1.332 3.377.163.217 2.3 3.512 5.571 4.928 2.71 1.173 3.261.94 3.86.883.597-.058 1.93-.79 2.202-1.552.272-.763.272-1.415.19-1.552-.082-.136-.299-.217-.625-.38z"/>
+        </svg>
+        <span class="floating-wa-pulse"></span>
+    </a>
+
+    <!-- Custom Script File -->
+    <script src="script.js"></script>
+</body>
+</html>
